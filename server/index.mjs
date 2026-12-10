@@ -122,6 +122,14 @@ app.post('/api/subscribers', auth, (req, res) => {
   res.status(201).json({ subscriber: db.prepare(`SELECT id,name,email,phone,access_type AS accessType,status,plan,created_at AS createdAt FROM subscribers WHERE id=?`).get(id) });
 });
 
+app.use('/api', (_req, res) => res.status(404).json({ error: 'API endpoint not found.' }));
+app.use((err, _req, res, next) => {
+  if (res.headersSent) return next(err);
+  console.error('Red Root API request failed:', err?.message || 'unknown error');
+  const status = Number.isInteger(err?.status) && err.status >= 400 && err.status < 500 ? err.status : 500;
+  res.status(status).json({ error: status === 400 ? 'Request body is invalid.' : 'The server could not complete this request.' });
+});
+
 if (process.env.NODE_ENV === 'production') {
   const dist = path.join(root, '..', 'dist');
   app.use(express.static(dist, { index: false }));

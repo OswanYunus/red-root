@@ -69,6 +69,7 @@ button{border-radius:2px!important}
 .auth-form>p{margin-bottom:29px}
 .auth-form label,.subscriber-modal label{display:block;font-size:11px;font-weight:700;margin:17px 0;color:#414c44}
 .auth-form input,.subscriber-modal input,.subscriber-modal select{display:block;width:100%;margin-top:7px;padding:13px;border:1px solid #c9c9bf;background:#fff;border-radius:2px!important;outline-color:var(--rr-red)}
+.password-field{display:block;position:relative}.password-field input{padding-right:48px}.password-visibility{position:absolute;right:1px;top:8px;width:42px;height:42px;display:grid;place-items:center;background:transparent;color:#69736c}.password-visibility:hover{color:var(--rr-red);background:#f2f0e9}.password-visibility:focus-visible{outline:2px solid var(--rr-red);outline-offset:1px}
 .auth-submit{width:100%;justify-content:center;margin-top:12px}
 .auth-submit:disabled{opacity:.55}
 .auth-switch{text-align:center;margin-top:20px;font-size:11px;color:#6f7971}
