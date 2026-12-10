@@ -1,10 +1,11 @@
 {
-  "name": "centipid-replica",
+  "name": "red-root-frontend-prototype",
   "private": true,
   "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port 5190",
+    "preview": "vite preview --port 5190",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b --noEmit"
   },

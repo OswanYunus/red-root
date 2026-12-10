@@ -1,18 +1,23 @@
-# Red Root
+# Red Root — Frontend presentation
 
-A locally runnable ISP operations and billing portal prototype built with React, TypeScript, and Vite.
+This branch is the investor/lecturer-facing frontend prototype. It is designed to demonstrate the Red Root product identity and interaction flow with presentation/sample data. It intentionally contains no application database, authentication service, payment processor, or live network integrations.
 
-## Run locally
+## Run the presentation locally
+
+Requirements: Node.js 20.19+ (22 LTS recommended) and npm.
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Build
+Open the Vite URL shown in the terminal (normally `http://localhost:5190`).
+
+## Create a presentation build
 
 ```sh
 npm run build
+npm run preview
 ```
 
-The current prototype includes an operations overview, navigation for subscriber/network/billing areas, a fiber-map visualization, developer settings, and a configurable captive portal preview. Settings and template choices persist in browser storage. Payment, messaging, map data, and external API integrations are demo-only and do not contact live services.
+Use this branch for demos and screenshots. Application services, database schema, signup, session security, and persistent subscriber records are developed on `main`; those features are not part of this frontend-only build.
